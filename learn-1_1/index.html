@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Главная — сервис</title>
+
+    <script src="blocking-head-demo.js"></script>
+
+    <link rel="stylesheet" href="heavy-framework.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=block"
+    />
+  </head>
+  <body>
+    <header class="main-header">
+      <h1>Добро пожаловать!</h1>
+      <p class="subtitle">Самый быстрый сервис в мире</p>
+    </header>
+
+    <div class="sr-only" style="display: none">
+      Скрытый текст для скринридеров
+    </div>
+
+    <div class="placeholder-box" style="visibility: hidden">Заглушка</div>
+
+    <main>
+      <div id="list-root"></div>
+
+      <script src="analytics.js"></script>
+
+      <img src="https://picsum.photos/800/450" alt="Баннер" />
+
+      <p>Текст основной статьи — первый абзац.</p>
+      <p>Второй абзац.</p>
+      <p>Третий абзац.</p>
+    </main>
+
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="non-critical-widgets.css" />
+
+    <script>
+      var hdr = document.querySelector(".main-header");
+      if (hdr) {
+        hdr.style.boxShadow = "0 2px 8px rgb(0 0 0 / 0.12)";
+      }
+    </script>
+  </body>
+</html>

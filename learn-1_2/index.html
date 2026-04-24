@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Задание 1.2 — плавное движение и requestAnimationFrame</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>Задание 1.2: плавное движение и requestAnimationFrame</h1>
+      <p class="lead">
+        Реализуйте плавное перемещение квадрата кнопками «Влево» / «Вправо» на
+        JavaScript (ориентир — плавность как у ~60 FPS). CSS
+        <code>transition</code> и <code>@keyframes</code> для движения не
+        использовать. Смещение — только через <code>transform</code> (например
+        <code>translate3d</code>), не через <code>top</code> /
+        <code>left</code>: так движение обычно дешевле для браузера. Кадры
+        синхронизируйте с отрисовкой через <code>requestAnimationFrame</code>
+        (см. комментарии в <code>main.js</code>).
+      </p>
+    </header>
+
+    <main class="layout">
+      <section class="controls" aria-label="Управление">
+        <button type="button" id="btn-left" class="btn">Влево</button>
+        <button type="button" id="btn-right" class="btn">Вправо</button>
+      </section>
+
+      <section class="stage-wrap" aria-label="Область движения">
+        <div id="stage" class="stage">
+          <div id="square" class="square" role="img" aria-label="Квадрат"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* TODO: оформите .profile-card. */
+/* TODO: добавьте конфликтующие правила для button, .button, .profile-card .button и .button-primary. */
+/* TODO: добавьте правила для .status и .profile-card .status-online. */
+/* TODO: оформите .skills как бейджи и объясните, какие селекторы победили. */

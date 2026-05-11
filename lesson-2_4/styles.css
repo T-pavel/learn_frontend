@@ -1,0 +1,13 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* TODO: оформите светлую тему по умолчанию. */
+/* TODO: опишите класс body.dark-theme. */
+/* TODO: скройте .settings-panel без класса .is-open и покажите с этим классом. */
+/* TODO: добавьте transition для цветов или фона. */

@@ -1,0 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* TODO: оформите header, навигацию, hero-секцию, карточки напитков и footer. */
+/* TODO: добавьте состояние для класса .is-selected, который будет переключаться из JS. */

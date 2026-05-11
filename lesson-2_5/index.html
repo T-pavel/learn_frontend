@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Loop</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <section class="event-loop-demo">
+        <h1>Event Loop</h1>
+        <p>Запустите сценарии, предскажите порядок сообщений и сравните прогноз с логом.</p>
+
+        <div class="controls">
+          <button class="run-a" type="button">Сценарий A</button>
+          <button class="run-b" type="button">Сценарий B</button>
+          <button class="run-c" type="button">Сценарий C</button>
+          <button class="clear-log" type="button">Очистить лог</button>
+        </div>
+
+        <ol class="log" aria-live="polite"></ol>
+      </section>
+    </main>
+  </body>
+</html>

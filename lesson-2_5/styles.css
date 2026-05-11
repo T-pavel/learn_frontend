@@ -1,0 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* TODO: оформите страницу, кнопки и список .log. */
+/* TODO: сделайте так, чтобы длинные сообщения в логе оставались читаемыми. */

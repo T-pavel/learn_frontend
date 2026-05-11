@@ -1,0 +1,13 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* TODO: задайте .container так, чтобы контент не прилипал к краям и имел max-width. */
+/* TODO: оформите header, nav, .course-card и кнопки. */
+/* TODO: сделайте .courses сеткой mobile first. */
+/* TODO: добавьте media queries для 600px и 1024px. */
